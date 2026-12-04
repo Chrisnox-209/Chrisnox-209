@@ -50,7 +50,7 @@
 | **Call Me Maybe** | constrained decoding - forcer un LLM à générer du JSON structuré et typé. | **123/100** | ✅ |
 | **Codexion** | simulation multithread avec POSIX Threads, mutex et variables de condition. | **100/100** | ✅ |
 | **RAG** | Pipeline RAG lexical haute performance indexant le dépôt vLLM, propulsé par Qwen3-0.6B. | **110/100** | ✅ |
-| **Pacman** | Implémentation orientée objet d'un moteur de jeu Pac-Man en Python avec interface graphique. | *À venir* | 🔜 |
+| **Pacman** | Implémentation orientée objet d'un moteur de jeu Pac-Man en Python avec interface graphique. |  **100/100** | ✅ |
 | **NetPractice** | Configuration de réseaux TCP/IP : adressage IP, masques de sous-réseau, routage et passerelles. | *À venir* | 🔜 |
 
 </div>
